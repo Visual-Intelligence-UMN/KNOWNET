@@ -104,6 +104,7 @@ KNOWNET uses two different Neo4j environments, each serving a different purpose:
 - Requires computing or providing your own embeddings (see next section)  
 - Credentials and database URI must be configured locally  
 - Fully editable and meant for development
+
   Instructions on creating your own Neo4j can be found at [here](https://docs.google.com/document/d/1a8tYTHkM6_LUUuxKVS9BvD98zOYDVpNHL8cmqjE7K-g/edit?usp=sharing)
 
 
